@@ -131,6 +131,13 @@
     padding: 15px;
 }
 
+.hh26::after {
+    background-image: url("../hh-2026/assets/hh26_logo.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    padding: 15px;
+}
+
 
 /* END HACKATHON LOGOS */
 
