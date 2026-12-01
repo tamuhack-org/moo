@@ -17,6 +17,7 @@ You can visit the site at [https://tamuhack.org/](https://tamuhack.org/)
 - https://tamuhack.org/th/2018
 - https://tamuhack.org/th/2016
 - https://tamuhack.org/hh
+- https://tamuhack.org/hh/2026
 - https://tamuhack.org/hh/2025
 - https://tamuhack.org/hh/2024
 - https://tamuhack.org/hh/2023
@@ -55,7 +56,7 @@ For the Howdy Hack 2018 landing page:
 
 In order to add a new timeline event, the code will need to be updated in two locations.
 
-1. Add a new class to [horizontal-timeline.css](https://github.com/tamuhack-org/moo/blob/master/static/styles/horizontal-timeline.css) with the `::after` selector. The naming convention for the class is `{event-abbreviation}{year-abbreviation}`. Make sure to set the correct logo as the background image.
+1. Add a new class to [horizontal-timeline.css](https://github.com/tamuhack-org/moo/public/static/styles/horizontal-timeline.css) with the `::after` selector. The naming convention for the class is `{event-abbreviation}{year-abbreviation}`. Make sure to set the correct logo as the background image.
 2. Create a new info file in [`/past-hackathons-info`](./past-hackathons-info/). The naming convention is `{event-abbreviation}{year-abbreviation}-info.js` (e.g., `th25-info.js`)
 3. Fill out the event information in the info file and export it as a constant.
 
